@@ -1,0 +1,6 @@
+{
+  "name": "Weekly Review",
+  "description": "Reflect every Sunday with three structured questions, track weekly goals and habits, and receive grounded AI personal growth insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
